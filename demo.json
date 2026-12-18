@@ -1,0 +1,442 @@
+{
+  "client": "BIBIBOP",
+  "logo": "https://bibibop.com/wp-content/uploads/2021/02/Bibibop_logo_sort.png",
+  "logo_style": "chip",
+  "contact": "ryan@twowheelsmarketing.com",
+  "intro": "We're writing BIBIBOP's blog posts for January through March. Your opinions, stories and behind-the-counter details are what make them sound like BIBIBOP and not like every other food blog. Pick a post, talk or type, and we'll do the writing.",
+  "items": [
+    {
+      "month": "January 2027",
+      "tab": "Protein and workouts",
+      "title": "Protein Before or After a Workout? What the Research Says",
+      "kind": "Update to an existing post",
+      "url": "https://bibibop.com/2024/03/06/the-benefits-of-eating-protein-before-or-after-working-out/",
+      "about": "The most-seen post on the blog, rewritten for New Year fitness goals. We'll cover what the research says about protein timing. Your part is what real BIBIBOP guests and team members eat around their workouts.",
+      "question": "Who eats BIBIBOP around their workouts, and what do they order?",
+      "helps": [
+        {
+          "title": "Go-to workout bowls",
+          "ask": "What you, your team or your regulars order before or after a workout, and why.",
+          "eg": "Our ops lead gets double Chicken on White Rice after his morning lift, with Roasted Sesame Broccoli and Gochujang. He says it's the only lunch that holds him until dinner."
+        },
+        {
+          "title": "Gyms, teams and races",
+          "ask": "Gyms, run clubs, school teams or races you feed, sponsor or give a discount to.",
+          "eg": "We cater the team dinner for a local high school cross country team before their big meet every fall."
+        },
+        {
+          "title": "What changes in January",
+          "ask": "Do orders change after New Year's? More double protein, more Crispy Romaine, smaller bowls?",
+          "eg": "Double protein orders jump every January, and Crispy Romaine bowls outsell rice for the first couple of weeks."
+        },
+        {
+          "title": "Double protein and add-ons",
+          "ask": "How double protein works in store, online and in the app, and anything guests often miss.",
+          "eg": "Any protein can be doubled, and you can mix two different proteins. Most people don't know they can do half Steak, half Chicken."
+        },
+        {
+          "title": "What not to say",
+          "ask": "Fitness or weight loss claims you're not comfortable with, and how you'd like topics like GLP-1 handled.",
+          "eg": "Keep it about fueling up and feeling good. Don't promise muscle gain or weight loss."
+        }
+      ],
+      "confirm": [
+        "Is Miso Glazed Salmon on the menu at every store, so we can recommend it as a workout protein?"
+      ]
+    },
+    {
+      "month": "January 2027",
+      "tab": "Vegan bibimbap",
+      "title": "Vegan Bibimbap: How to Build a Plant-Based Korean Bowl",
+      "kind": "New post",
+      "about": "A Veganuary guide to building a plant-based Korean bowl, with BIBIBOP's vegan options. We have the vegan marks from your nutrition guide. Your part is how your team builds it and what vegan guests should know.",
+      "question": "How would BIBIBOP build the best vegan bowl, and what should plant-based guests know before they order?",
+      "helps": [
+        {
+          "title": "Your team's favorite vegan bowls",
+          "ask": "The base, protein, toppings and sauce your team would pick, and why.",
+          "eg": "Purple Rice, Organic Tofu, Kimchi, Roasted Sesame Broccoli, Pickled Red Onion and Sesame Ginger. It's what our vegan crew members make for themselves."
+        },
+        {
+          "title": "How the tofu is made",
+          "ask": "How the Organic Tofu is marinated and cooked, and whether it shares a grill or utensils with meat.",
+          "eg": "The tofu is marinated in store every morning and cooked on its own section of the grill with its own spatula."
+        },
+        {
+          "title": "What vegan guests ask",
+          "ask": "The questions plant-based guests ask at the line, and what your team tells them.",
+          "eg": "The first question is always whether the kimchi has fish sauce. Ours doesn't, so we point them to it right away."
+        },
+        {
+          "title": "Calling it bibimbap",
+          "ask": "Our sauce post says BIBIBOP doesn't serve bibimbap under that name. How do you want us to describe your bowls next to traditional bibimbap? This also applies to the Chicken Bibimbap post.",
+          "eg": "Say our bowls are inspired by bibimbap. Traditional bibimbap comes in a hot stone bowl with a set mix of toppings, and ours are built your way."
+        },
+        {
+          "title": "Veganuary plans",
+          "ask": "Any January promotion, social posts or menu news we should mention.",
+          "eg": "We're running a tofu bowl offer in the app the first two weeks of January."
+        }
+      ],
+      "confirm": [
+        "Is BIBIBOP's Kimchi made without fish sauce or shrimp paste, so we can call it vegan?",
+        "Your nutrition guide leaves Cucumber without a vegan mark. Is it vegan?",
+        "Your guide says kitchens share cooking and prep areas. How should we word cross-contact for vegan guests?"
+      ]
+    },
+    {
+      "month": "January 2027",
+      "tab": "Gluten-free kitchens",
+      "title": "Gluten-Free Restaurants: How to Tell If a Kitchen Is Truly Gluten-Free",
+      "kind": "New post",
+      "about": "Timed for National Gluten-Free Day, January 13. It targets the biggest search term in our research, gluten-free restaurants, at about 201,000 searches a month. The post explains what to look for in a kitchen. BIBIBOP is the example, so the more real detail, the stronger it is.",
+      "question": "What does BIBIBOP do behind the counter to keep the menu gluten-free that guests never see?",
+      "helps": [
+        {
+          "title": "Your kitchen process",
+          "ask": "Ingredient checks, supplier changes, deliveries, staff training, what happens if something with gluten shows up.",
+          "eg": "No new ingredient reaches a store until our culinary team checks the label. If a supplier changes a recipe, it comes off the menu until it's checked again."
+        },
+        {
+          "title": "Your certification",
+          "ask": "What the Gluten Intolerance Group certification involves: since when, how often you're audited, what they check. Does Gluten-Free Safe Space still apply?",
+          "eg": "Every store has been certified since 2020, and each one gets a yearly audit plus surprise ingredient checks."
+        },
+        {
+          "title": "Why the whole menu is gluten-free",
+          "ask": "The story behind the decision. Who made it and why.",
+          "eg": "Early on, guests with celiac kept asking which bowls were safe. It was easier and safer to make all of them safe."
+        },
+        {
+          "title": "What celiac guests tell you",
+          "ask": "Stories, messages or reviews from guests who eat gluten-free, or parents of kids who do.",
+          "eg": "A mom told one of our managers it's the only restaurant where her daughter can order without asking twenty questions."
+        },
+        {
+          "title": "National Gluten-Free Day",
+          "ask": "Anything planned for January 13 we should mention.",
+          "eg": "Rewards members get bonus points on January 13."
+        }
+      ],
+      "confirm": [
+        "Your menu is 100% gluten-free, but your nutrition guide says you can't guarantee against gluten cross-contamination. Exactly how should we word that?",
+        "Is tamari used in every sauce and marinade, with no regular soy sauce anywhere in the kitchen?",
+        "Your nutrition page says Sweet Potato Noodles are sauteed with soy sauce. Should that read tamari?"
+      ]
+    },
+    {
+      "month": "January 2027",
+      "tab": "Purple rice",
+      "title": "What Is Purple Rice? Flavor, Nutrition and How It Compares to White Rice",
+      "kind": "New post",
+      "about": "BIBIBOP already shows up in Google for purple rice, but no post explains it. We'll cover what purple rice is and how it compares nutritionally. Your part is how BIBIBOP makes it and how guests react to it.",
+      "question": "What's the story behind BIBIBOP's Purple Rice?",
+      "helps": [
+        {
+          "title": "How you make it",
+          "ask": "Your nutrition page says it's black and white rice steamed together. What's the mix, what kind of black rice, how often is it cooked?",
+          "eg": "One part black rice to three parts white, rinsed and soaked, then cooked in every store a few times a day."
+        },
+        {
+          "title": "Why it's on the menu",
+          "ask": "When it was added and why.",
+          "eg": "We added it a few years in because guests wanted a heartier rice that wasn't brown rice."
+        },
+        {
+          "title": "Taste and pairings",
+          "ask": "How your team describes the flavor and texture, and the toppings and sauces it goes best with.",
+          "eg": "A little nutty and chewier than white rice. It's best with Korean BBQ Beef and Yum Yum."
+        },
+        {
+          "title": "How guests react",
+          "ask": "How popular it is next to White Rice, and what first-timers ask.",
+          "eg": "About a third of rice bowls are Purple Rice. People always ask if it's dyed. It isn't, the color comes from the black rice."
+        },
+        {
+          "title": "Purple rice in Korea",
+          "ask": "Any family or team connection to rice mixed with black rice at home.",
+          "eg": "A few of our Korean team members grew up eating rice mixed with black rice at home. It's an everyday thing there, not a health food trend."
+        }
+      ],
+      "confirm": []
+    },
+    {
+      "month": "February 2027",
+      "tab": "Is Korean food gluten-free?",
+      "title": "Is Korean Food Gluten-Free? What to Order and What to Avoid",
+      "kind": "Update to an existing post",
+      "url": "https://bibibop.com/2024/01/04/savoring-health-the-benefits-of-gluten-free-korean-dining/",
+      "about": "An update to your Is Korean Food and Dining Gluten Free? post. It will explain which Korean dishes usually contain gluten and how BIBIBOP makes Korean flavors gluten-free with tamari. The January gluten-free kitchen post covers your process, so this one is about the food.",
+      "question": "What do people get wrong about Korean food and gluten, and how does BIBIBOP make Korean flavors gluten-free?",
+      "helps": [
+        {
+          "title": "Your sauces",
+          "ask": "Most store-bought gochujang has wheat or barley. Who makes BIBIBOP's sauces, and what's different about them?",
+          "eg": "Our gochujang is made to our own recipe without wheat or barley. Most jars at the grocery store have one or the other."
+        },
+        {
+          "title": "Dishes guests ask for",
+          "ask": "Korean dishes guests expect to find, and what your team tells them.",
+          "eg": "People ask for japchae all the time. We tell them our Sweet Potato Noodles are our version, made with tamari."
+        },
+        {
+          "title": "Home cooking versus BIBIBOP",
+          "ask": "Korean dishes from your team's homes that would need changes to be gluten-free.",
+          "eg": "My mom's japchae uses regular soy sauce, so it isn't gluten-free. Ours uses tamari."
+        },
+        {
+          "title": "Tips for eating out",
+          "ask": "What you'd tell a gluten-free guest to ask at other Korean restaurants.",
+          "eg": "Ask about the soy sauce first. It's in almost every marinade and dipping sauce."
+        }
+      ],
+      "confirm": [
+        "Is free miso soup still offered? If so, how does a guest get it, and is it gluten-free?",
+        "The current post says soy sauce is gluten-free and that bibimbap uses barley rice. We'll correct both. Anything else in it you know is out of date?"
+      ]
+    },
+    {
+      "month": "February 2027",
+      "tab": "Chicken bibimbap",
+      "title": "Chicken Bibimbap: A Lighter Way to Eat Korean",
+      "kind": "New post",
+      "about": "Features the Chicken and Spicy Chicken bowls. We'll use your nutrition guide for the numbers. Your part is how the chicken is made and how your team orders it.",
+      "question": "What makes BIBIBOP's chicken different, and what's the best way to build a chicken bowl?",
+      "helps": [
+        {
+          "title": "How the chicken is made",
+          "ask": "Cut, marinade, how it's cooked and where it comes from. What's different about Spicy Chicken?",
+          "eg": "Antibiotic-free thigh meat, marinated overnight in a garlic tamari marinade and grilled in small batches all day."
+        },
+        {
+          "title": "Favorite chicken bowls",
+          "ask": "Your team's lighter, higher-protein and spicy chicken builds.",
+          "eg": "Crispy Romaine, Spicy Chicken, Cucumber, Pickled Red Onion, Bean Sprouts and Sesame Ginger. Light but filling."
+        },
+        {
+          "title": "Chicken or Spicy Chicken",
+          "ask": "How spicy Spicy Chicken really is, which one sells more, and what first-timers ask.",
+          "eg": "Spicy Chicken is medium heat. Most people pair it with Yum Yum to cool it down."
+        },
+        {
+          "title": "Calling it bibimbap",
+          "ask": "If you answered this on the Vegan Bibimbap post, skip it. Otherwise, how should we describe your bowls next to traditional bibimbap?",
+          "eg": "Say inspired by bibimbap, built your way."
+        }
+      ],
+      "confirm": [
+        "Your nutrition page tiles show Chicken at 210 calories and 24 grams of protein, and your nutrition guide shows 240 and 31. Which is current?"
+      ]
+    },
+    {
+      "month": "February 2027",
+      "tab": "Korean street food",
+      "title": "Korean Street Food 101: 12 Dishes to Know",
+      "kind": "New post",
+      "about": "A guide to 12 Korean street foods, from tteokbokki to hotteok. BIBIBOP already shows up for searches like kimbap near me and tteokbokki near me. Your part is your team's real experience with these foods and where they connect to BIBIBOP.",
+      "question": "Which Korean street foods does your team love, and where do they show up in BIBIBOP's flavors?",
+      "helps": [
+        {
+          "title": "Your team's favorites",
+          "ask": "Street foods your team grew up with or ate in Korea, and the memories that go with them.",
+          "eg": "Tteokbokki from a cart outside my school in Seoul, eaten with a toothpick on the walk home."
+        },
+        {
+          "title": "Where BIBIBOP borrows from street food",
+          "ask": "Menu items, sauces or flavors inspired by street food.",
+          "eg": "Our Yum Yum sauce started as a take on the sweet and spicy sauce on Korean fried chicken."
+        },
+        {
+          "title": "Ever on the menu?",
+          "ask": "Have you served, tested or thought about kimbap, tteokbokki or other street foods? Anything coming that we can hint at?",
+          "eg": "We tested a kimbap side in two stores a few years ago. It sold well but slowed down the line."
+        },
+        {
+          "title": "Where to try them",
+          "ask": "Korean markets, festivals or restaurants near your stores you'd send people to.",
+          "eg": "Our team shops at the Korean market near our Columbus office, and the frozen hotteok is worth the trip."
+        }
+      ],
+      "confirm": []
+    },
+    {
+      "month": "February 2027",
+      "tab": "Korean BBQ",
+      "title": "What Is Korean BBQ? The Main Cuts, the Sauces and the Bowl Version",
+      "kind": "New post",
+      "about": "Explains Korean BBQ, the main cuts and sauces, then BIBIBOP's bowl version. BIBIBOP already shows up for korean bbq without a page built for it. Your part is how the Korean BBQ Beef is made and your team's BBQ experience.",
+      "question": "How is BIBIBOP's Korean BBQ Beef made, and how does it compare to the Korean BBQ people know?",
+      "helps": [
+        {
+          "title": "How the beef is made",
+          "ask": "The cut, the marinade, and how it's cooked in store.",
+          "eg": "Thin-sliced beef marinated in tamari, garlic and Asian pear, seared to order so the edges caramelize."
+        },
+        {
+          "title": "Korean BBQ Beef or Steak",
+          "ask": "How the two beef options differ, and who orders which.",
+          "eg": "Korean BBQ Beef is sweeter and thinner, like bulgogi. Steak is cubed and savory, for people who want a bigger bite."
+        },
+        {
+          "title": "Korean BBQ memories",
+          "ask": "Your team's favorite Korean BBQ meals, at restaurants or family gatherings.",
+          "eg": "Every birthday in our family was galbi on a tabletop grill, with lettuce wraps and too many side dishes."
+        },
+        {
+          "title": "Building a BBQ-style bowl",
+          "ask": "How you'd build a bowl that tastes like a night at a Korean BBQ restaurant, and which sauce comes closest.",
+          "eg": "Crispy Romaine, Korean BBQ Beef, Kimchi, Cucumber and Gochujang. It eats like a lettuce wrap."
+        }
+      ],
+      "confirm": []
+    },
+    {
+      "month": "March 2027",
+      "tab": "Korean food 101",
+      "title": "Korean Food 101: A Beginner's Guide to What to Order",
+      "kind": "Update to an existing post",
+      "url": "https://bibibop.com/2025/07/10/bibibop-korean-food/",
+      "about": "An update to your Discover the Vibrant World of Korean Food at BIBIBOP post. It targets korean food near me, about 135,000 searches a month. The post was seen over 25,000 times in three months but got only 32 clicks, so it needs to be far more useful. It says nothing about BIBIBOP's story right now.",
+      "question": "What do you tell someone who has never had Korean food when they walk up to the line?",
+      "helps": [
+        {
+          "title": "The first-timer bowl",
+          "ask": "What your team recommends to someone who's never had Korean food.",
+          "eg": "White Rice, Chicken, Corn, Carrots, Cucumber, Cage-Free Egg and Teriyaki. Mild, familiar and a good start."
+        },
+        {
+          "title": "What first-timers ask",
+          "ask": "The questions you hear most from new guests.",
+          "eg": "Is it spicy? What's gochujang? What's in Yum Yum?"
+        },
+        {
+          "title": "How BIBIBOP started",
+          "ask": "The founding story in your words: who, when, and why Korean food.",
+          "eg": "Our founder wanted a fast, healthy way to share the food he grew up with, and opened the first store near campus."
+        },
+        {
+          "title": "Your second and third visits",
+          "ask": "How to try more Korean flavors once someone has a favorite.",
+          "eg": "Swap Teriyaki for Gochujang, then add Kimchi. That's the path most regulars take."
+        },
+        {
+          "title": "Korean words worth knowing",
+          "ask": "Food words your team uses that a beginner should learn.",
+          "eg": "Banchan, the little side dishes. Gochugaru, the chili flakes in kimchi."
+        }
+      ],
+      "confirm": []
+    },
+    {
+      "month": "March 2027",
+      "tab": "Is bibimbap healthy?",
+      "title": "Is Bibimbap Healthy? Calories, Protein and Nutrition Facts",
+      "kind": "New post",
+      "about": "Timed for National Nutrition Month. We'll use your nutrition guide for every figure. Your part is how BIBIBOP thinks about healthy food and where you draw the line on health claims.",
+      "question": "What makes a BIBIBOP bowl a healthy choice, in your words?",
+      "helps": [
+        {
+          "title": "How the menu is designed",
+          "ask": "The thinking behind what's on the menu and what isn't.",
+          "eg": "Nothing fried, nothing frozen, and vegetables are half the bowl."
+        },
+        {
+          "title": "Made fresh in store",
+          "ask": "What's chopped, cooked or made in every store each day.",
+          "eg": "Vegetables are chopped in every store each morning. Nothing arrives pre-cut."
+        },
+        {
+          "title": "A nutrition expert we can quote",
+          "ask": "A dietitian or culinary lead, on staff or a partner, who could give us a short quote.",
+          "eg": "Our culinary director works with a registered dietitian on every new item, and she's happy to be quoted."
+        },
+        {
+          "title": "National Nutrition Month",
+          "ask": "Anything planned for March we should mention.",
+          "eg": "We're adding calorie filters to the app in March."
+        },
+        {
+          "title": "Claims to avoid",
+          "ask": "Health words or claims you don't want on your website.",
+          "eg": "No clean eating, no detox, nothing about weight loss."
+        }
+      ],
+      "confirm": [
+        "Is a standard bowl one base, one protein, four toppings and one sauce?",
+        "Does the BIBICup still come with a half portion base?",
+        "Are vegetable toppings still unlimited?"
+      ]
+    },
+    {
+      "month": "March 2027",
+      "tab": "Tofu vs chicken",
+      "title": "Tofu vs Chicken: Which Bowl Protein Fits Your Goals?",
+      "kind": "New post",
+      "about": "Compares two BIBIBOP proteins for National Nutrition Month, using your nutrition guide for the numbers. Your part is who orders each one and how your team would choose.",
+      "question": "Who orders tofu, who orders chicken, and how would your team help someone choose?",
+      "helps": [
+        {
+          "title": "Who orders which",
+          "ask": "Roughly how they compare in sales, and the kind of guest who orders each.",
+          "eg": "Chicken is our top seller by far. Tofu is about one bowl in ten, mostly regulars who order it every time."
+        },
+        {
+          "title": "Taste and texture",
+          "ask": "How your team describes each one, and the sauces that suit each best.",
+          "eg": "The tofu gets a crispy edge on the grill and soaks up sauce. It's best with Sesame Ginger."
+        },
+        {
+          "title": "Switching sides",
+          "ask": "Guests or team members who switched from one to the other, and why.",
+          "eg": "One of our managers tried tofu for a month-long challenge years ago and never went back."
+        },
+        {
+          "title": "Getting the most from each",
+          "ask": "Toppings that round out a tofu bowl or a chicken bowl.",
+          "eg": "Add Black Beans and Cage-Free Egg to a tofu bowl if you want more protein."
+        }
+      ],
+      "confirm": [
+        "Is the tofu non-GMO as well as organic?"
+      ]
+    },
+    {
+      "month": "March 2027",
+      "tab": "Kimchi taste",
+      "title": "What Does Kimchi Taste Like? A First Timer's Guide",
+      "kind": "Already drafted",
+      "about": "We've drafted this one and are holding it until March to spread out the kimchi posts. Your answers get added before it comes to you for review.",
+      "question": "How would your team describe BIBIBOP's kimchi to someone who has never tried it?",
+      "helps": [
+        {
+          "title": "How your kimchi is made",
+          "ask": "Who makes it, the recipe basics, and how long it ferments.",
+          "eg": "It's made to our recipe by a family-run kimchi maker and fermented about a week before it reaches stores."
+        },
+        {
+          "title": "How it tastes",
+          "ask": "How spicy and how sour it is, and how it changes as it ages.",
+          "eg": "Mild for kimchi. More tangy than hot, with a little crunch."
+        },
+        {
+          "title": "First reactions",
+          "ask": "What guests say the first time they try it, and how your team gets people to try it.",
+          "eg": "We hand out a sample cup, and most people add it to their next bowl."
+        },
+        {
+          "title": "Best pairings",
+          "ask": "The bowls, proteins and sauces it goes best with.",
+          "eg": "Korean BBQ Beef and Kimchi is the classic. The sweetness balances the sour."
+        },
+        {
+          "title": "Kimchi at home",
+          "ask": "Team stories of making or eating kimchi with family.",
+          "eg": "Every November my grandmother's whole street made kimchi together for the winter."
+        }
+      ],
+      "confirm": [
+        "Is BIBIBOP's Kimchi made without fish sauce or shrimp paste? Our What Is Kimchi post says so."
+      ]
+    }
+  ]
+}
