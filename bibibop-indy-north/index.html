@@ -1,0 +1,446 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- EDIT 1: page title and description -->
+<title>Your First Bowl Is On Us | BIBIBOP Westfield, Zionsville &amp; Whitestown</title>
+<meta name="description" content="New to BIBIBOP? Join BIBIBOP Rewards and your first bowl is on us with a $5 minimum purchase. Visit us in Westfield, Zionsville or Whitestown.">
+<link rel="icon" href="https://bibibop.com/wp-content/uploads/2021/02/Bibibop_favicon-125x125.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Sanchez:ital@1&display=swap" rel="stylesheet">
+<style>
+:root{
+  --orange:#f05223;
+  --orange-dk:#c93f16;
+  --orange-lt:#fff0eb;
+  --ink:#313131;
+  --muted:#666;
+  --snow:#f4f2f7;
+  --white:#fff;
+  --radius:18px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;font-family:"Poppins",sans-serif;color:var(--ink);background:var(--white);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+.accent{font-family:"Sanchez",serif;font-style:italic;font-weight:400}
+
+/* Header */
+.top{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(6px);border-bottom:1px solid #eee}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:66px}
+.top img{height:30px;width:auto}
+.top nav{display:flex;gap:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-family:inherit;font-weight:600;text-decoration:none;border:0;cursor:pointer;border-radius:999px;padding:13px 26px;font-size:15px;transition:transform .15s ease,background .15s ease;white-space:nowrap}
+.btn:hover{transform:translateY(-1px)}
+.btn-primary{background:var(--orange);color:var(--white);box-shadow:0 6px 18px rgba(240,82,35,.28)}
+.btn-primary:hover{background:var(--orange-dk)}
+.btn-ghost{background:transparent;border:2px solid var(--orange);color:var(--orange-dk);padding:11px 22px}
+.btn-white{background:var(--white);color:var(--orange-dk)}
+.btn-sm{padding:9px 18px;font-size:14px}
+.btn-ghost.btn-sm{padding:7px 16px}
+
+/* Hero */
+.hero{position:relative;background:linear-gradient(180deg,#fffaf7,#ffe9de);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center;min-height:590px}
+.hero-copy{max-width:560px;padding:56px 0;position:relative;z-index:2}
+.pill{display:inline-block;background:var(--white);color:var(--orange-dk);font-weight:600;font-size:14px;padding:7px 16px;border-radius:999px;margin-bottom:20px}
+.hero h1{font-size:clamp(40px,6vw,68px);line-height:1.02;margin:0 0 18px;font-weight:800;letter-spacing:-.025em}
+.hero h1 .big{color:var(--orange)}
+.hero p.lead{font-size:18px;color:#4a4a4a;margin:0 0 28px}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px}
+.hero .note{font-size:13px;color:var(--muted);margin:18px 0 0;max-width:460px}
+.hero-art{position:relative;align-self:stretch}
+.hero-art:before{content:"";position:absolute;width:760px;height:760px;border-radius:50%;background:var(--orange);left:60px;top:50%;transform:translateY(-50%)}
+.hero-art .bowl{position:absolute;width:590px;height:auto;max-width:none;left:20px;top:50%;margin-top:-295px;filter:drop-shadow(0 26px 34px rgba(90,25,5,.38));animation:settle 1.1s cubic-bezier(.2,.8,.2,1) both}
+@keyframes settle{from{transform:rotate(-38deg) scale(.94)}to{transform:none}}
+.seal{position:absolute;z-index:2;left:-14px;bottom:52px;width:132px;height:132px;border-radius:50%;background:var(--white);color:var(--orange-dk);display:grid;place-content:center;text-align:center;font-weight:800;line-height:1;transform:rotate(-10deg);box-shadow:0 10px 26px rgba(90,25,5,.25)}
+.seal b{font-size:34px;letter-spacing:-.02em}
+.seal span{font-size:13px;font-weight:600;margin-top:5px;color:var(--ink)}
+
+/* Offer steps */
+.offer{background:var(--orange);color:var(--white);padding:40px 0}
+.offer ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:26px;counter-reset:o}
+.offer li{counter-increment:o;display:grid;grid-template-columns:auto 1fr;grid-template-rows:auto 1fr;gap:2px 16px;align-items:start}
+.offer li:before{content:counter(o);grid-row:1/3;display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:var(--white);color:var(--orange-dk);font-weight:800;font-size:20px}
+.offer b{font-size:20px;line-height:1.25;font-weight:700}
+.offer span{font-size:15px}
+
+/* Sections */
+section{padding:80px 0}
+h2{font-size:clamp(28px,3.6vw,42px);line-height:1.12;margin:0 0 14px;font-weight:700;letter-spacing:-.015em;text-wrap:balance}
+.sub{color:var(--muted);font-size:17px;max-width:640px;margin:0 0 36px}
+.center{text-align:center}
+.center .sub{margin-left:auto;margin-right:auto}
+
+/* What is BIBIBOP */
+.what .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.what .wrap>*{min-width:0}
+.what .say{font-size:22px;color:var(--orange-dk);margin:0 0 10px}
+.what .sub{margin-bottom:0}
+.diagram{position:relative;max-width:540px;margin:0 auto}
+.diagram:before{content:"";position:absolute;inset:-9% 4% -12%;border-radius:50%;background:var(--orange-lt)}
+.diagram img{position:relative;width:100%;height:auto;filter:drop-shadow(0 18px 20px rgba(0,0,0,.16))}
+.dot{position:absolute;width:36px;height:36px;margin:-18px 0 0 -18px;border-radius:50%;background:var(--orange);color:var(--white);font-weight:700;font-size:16px;display:grid;place-items:center;border:3px solid var(--white);box-shadow:0 4px 10px rgba(0,0,0,.25)}
+figure{margin:0}
+figcaption{position:relative;text-align:center;font-size:15px;color:var(--muted);margin-top:52px}
+figcaption strong{color:var(--ink)}
+.nb{white-space:nowrap}
+.build{list-style:none;margin:28px 0 0;padding:0}
+.build li{display:grid;grid-template-columns:36px 1fr;gap:0 16px;padding:14px 0;border-top:1px solid #ece9ef}
+.build li>i{grid-row:1/3;width:32px;height:32px;border-radius:50%;background:var(--orange);color:var(--white);font-style:normal;font-weight:700;font-size:15px;display:grid;place-items:center}
+.build b{font-size:17px}
+.build span{color:var(--muted);font-size:15px}
+
+/* Why */
+.why{background:var(--snow)}
+.bento{display:grid;grid-template-columns:repeat(12,1fr);gap:18px}
+.tile{border-radius:var(--radius);overflow:hidden;background:var(--white);display:flex;flex-direction:column}
+.tile img{width:100%;object-fit:cover;flex:1;min-height:0}
+.tile div{padding:22px 24px 26px}
+.tile h3{margin:0 0 6px;font-size:21px;line-height:1.25;font-weight:700}
+.tile p{margin:0;color:var(--muted);font-size:15px}
+.t-gf{grid-column:span 7}
+.t-gf img{height:340px;flex:none;object-position:center 40%}
+.t-pro{grid-column:span 5}
+.t-pro img{height:340px;flex:none;object-position:center 62%}
+.t-fresh{grid-column:span 5}
+.t-fresh img{height:260px;flex:none}
+.t-kim{grid-column:span 7;flex-direction:row;background:var(--orange);color:var(--white)}
+.t-kim img{flex:0 0 42%;width:42%;height:auto}
+.t-kim div{align-self:center;padding:30px 34px}
+.t-kim h3{font-size:26px}
+.t-kim p{color:var(--white);font-size:16px}
+
+/* Stores */
+.stores{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:stretch}
+.stores>*{min-width:0}
+.list{display:flex;flex-direction:column;gap:16px}
+.store{border:2px solid #ece9ef;border-radius:var(--radius);padding:22px 24px;scroll-margin-top:90px;transition:border-color .15s}
+.store.on{border-color:var(--orange)}
+.store-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.store h3{margin:0;font-size:22px;font-weight:700;line-height:1.2}
+.show{background:none;border:0;padding:6px 0;font:600 14px "Poppins",sans-serif;color:var(--orange-dk);cursor:pointer;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+.store.on .show{color:var(--muted);text-decoration:none;cursor:default}
+.store dl{display:grid;grid-template-columns:76px 1fr;gap:5px 10px;margin:12px 0 18px;font-size:15px}
+.store dt{color:var(--muted)}
+.store dd{margin:0}
+.store .ctas{display:flex;gap:10px;flex-wrap:wrap}
+.map{border-radius:var(--radius);overflow:hidden;background:var(--snow);min-height:460px;position:relative}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.hol{font-size:14px;color:var(--muted);margin:20px 0 0}
+
+/* Questions */
+.faq{background:var(--orange-lt)}
+.faq .wrap{max-width:860px}
+details{background:var(--white);border-radius:14px;padding:2px 24px;margin-bottom:12px}
+summary{cursor:pointer;list-style:none;font-weight:600;font-size:17px;padding:18px 0;display:flex;justify-content:space-between;align-items:center;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";font-size:26px;color:var(--orange);font-weight:500;line-height:1}
+details[open] summary:after{content:"\2212"}
+details p,details ul{margin:0 0 20px;color:#555;font-size:15px}
+details ul{padding-left:18px}
+details li{margin-bottom:6px}
+
+/* Final CTA */
+.final{background:var(--orange);color:var(--white);padding:0;overflow:hidden}
+.final .wrap{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:40px}
+.final .txt{padding:72px 0}
+.final p{font-size:18px;margin:0 0 28px;max-width:460px}
+.final .ctas{display:flex;flex-wrap:wrap;gap:12px}
+.final .btn-ghost{border-color:var(--white);color:var(--white)}
+.final img{width:100%;height:100%;min-height:380px;max-height:480px;object-fit:cover;object-position:center 60%}
+
+footer{background:#1f1f1f;color:#bdbdbd;font-size:14px;padding:30px 0}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
+footer nav{display:flex;gap:20px;flex-wrap:wrap}
+footer a{text-decoration:none}
+footer a:hover{color:var(--white)}
+
+.mbar{display:none}
+
+@media (max-width:1000px){
+  .hero-art:before{width:560px;height:560px;left:70px}
+  .hero-art .bowl{width:440px;margin-top:-220px;left:30px}
+  .what .wrap{grid-template-columns:1fr;gap:48px}
+  .what figure{order:-1}
+  .diagram{margin-top:20px}
+  .stores{grid-template-columns:1fr}
+  .map{min-height:360px;order:-1}
+}
+@media (max-width:760px){
+  section{padding:58px 0}
+  .top nav .btn-ghost{display:none}
+  .hero .wrap{display:flex;flex-direction:column-reverse;gap:0;min-height:0}
+  .hero-copy{padding:26px 0 38px;max-width:none}
+  .hero-art{height:262px;width:100%}
+  .hero-art:before{width:520px;height:520px;left:50%;top:auto;bottom:18px;transform:translateX(-50%)}
+  .hero-art .bowl{width:330px;left:50%;margin-left:-165px;top:auto;bottom:-6px;margin-top:0}
+  .seal{width:98px;height:98px;left:4px;bottom:-14px}
+  .seal b{font-size:25px}
+  .seal span{font-size:11px;margin-top:3px}
+  .hero .ctas .btn{flex:1}
+  .offer{padding:32px 0}
+  .offer ol{grid-template-columns:1fr;gap:20px}
+  .tile,.t-kim{grid-column:1/-1;flex-direction:column}
+  .t-gf img,.t-pro img,.t-fresh img{height:240px}
+  .t-kim img{width:100%;height:220px;flex:none}
+  .t-kim div{padding:24px 24px 28px;align-self:auto}
+  .store{padding:20px}
+  .store .ctas .btn{flex:1}
+  .map{min-height:260px;scroll-margin-top:80px}
+  .final .wrap{grid-template-columns:1fr;gap:0}
+  .final .txt{padding:54px 0 36px}
+  .final img{min-height:0;height:300px;object-position:center 30%;margin:0 -22px;width:calc(100% + 44px);max-width:none}
+  .mbar{display:flex;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:var(--white);box-shadow:0 -6px 20px rgba(0,0,0,.1)}
+  .mbar .btn{flex:1;padding-left:12px;padding-right:12px}
+  body{padding-bottom:72px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .hero-art .bowl{animation:none}
+  .btn{transition:none}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a href="https://bibibop.com/" aria-label="BIBIBOP home"><img src="img/logo.png" alt="BIBIBOP" width="198" height="49"></a>
+    <nav>
+      <a class="btn btn-ghost btn-sm" href="#stores">Find My Store</a>
+      <a class="btn btn-primary btn-sm" href="https://bibibop.com/order/#signup">Get My Free Bowl</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- EDIT 2: offer and town names -->
+  <div class="hero">
+    <div class="wrap">
+      <div class="hero-copy">
+        <span class="pill" id="towns">Westfield, Zionsville &amp; Whitestown</span>
+        <h1>Your first bowl is <span class="big">on us.</span></h1>
+        <p class="lead">Meet BIBIBOP: warm, Korean-inspired bowls built your way, in a kitchen that is 100% gluten-free. Join BIBIBOP Rewards and try one free.</p>
+        <div class="ctas">
+          <a class="btn btn-primary" href="https://bibibop.com/order/#signup">Get My Free Bowl</a>
+          <a class="btn btn-ghost" href="#stores">Find My Store</a>
+        </div>
+        <p class="note">For new BIBIBOP Rewards members, with a $5 minimum purchase.</p>
+      </div>
+      <div class="hero-art">
+        <img class="bowl" src="img/bowl-top.webp" alt="BIBIBOP Fan Favorite bowl with chicken, purple rice, sweet potato noodles, broccoli, carrots, corn, potatoes and cheese" width="1100" height="1100">
+        <div class="seal" aria-hidden="true"><b>FREE</b><span>first bowl</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="offer" aria-label="How to get your free bowl">
+    <div class="wrap">
+      <ol>
+        <li><b>Join BIBIBOP Rewards</b><span>It's free, online or in the app.</span></li>
+        <li><b>Spend $5 or more</b><span>In-store, or order online for pickup.</span></li>
+        <li><b>Enjoy your free bowl</b><span>Then earn points toward the next one.</span></li>
+      </ol>
+    </div>
+  </div>
+
+  <section class="what" id="what">
+    <div class="wrap">
+      <div>
+        <h2>New here? Say it like it looks.</h2>
+        <p class="say accent">BEE-BEE-BOP</p>
+        <p class="sub">Our bowls are inspired by bibimbap, the Korean dish whose name means "mixed rice." You choose what goes in, we build it in front of you, and you mix it all together.</p>
+        <ol class="build">
+          <li><i>1</i><b>Start with a base</b><span>White Rice, Purple Rice, Sweet Potato Noodles, Honey Citrus Kale or Crispy Romaine</span></li>
+          <li><i>2</i><b>Pile on toppings</b><span>Roasted Sesame Broccoli, Carrots, Corn, Cucumber, Kimchi, Egg and more</span></li>
+          <li><i>3</i><b>Choose a protein</b><span>Chicken, Spicy Chicken, Korean BBQ Beef, Steak, Organic Tofu and more</span></li>
+          <li><i>4</i><b>Finish with sauce</b><span>Creamy Yum Yum, Teriyaki, Sesame Ginger, or spicy Gochujang and Sriracha</span></li>
+        </ol>
+      </div>
+      <figure>
+        <div class="diagram">
+          <img src="img/bowl-side.webp" alt="A finished BIBIBOP bowl, numbered to show the base, toppings, protein and sauce" width="737" height="456" loading="lazy">
+          <span class="dot" style="left:91%;top:33%" aria-hidden="true">1</span>
+          <span class="dot" style="left:23%;top:55%" aria-hidden="true">2</span>
+          <span class="dot" style="left:55%;top:14%" aria-hidden="true">3</span>
+          <span class="dot" style="left:47%;top:52%" aria-hidden="true">4</span>
+        </div>
+        <figcaption>Not sure where to start? Ask for the <strong>BIBIBOP Fan Favorite</strong>:<br>chicken, purple rice, noodles, veggies and Yum Yum Sauce.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="why">
+    <div class="wrap">
+      <h2>What makes BIBIBOP different</h2>
+      <p class="sub">Food that tastes good and leaves you feeling good after lunch.</p>
+      <div class="bento">
+        <div class="tile t-gf">
+          <img src="img/gluten-free-wall.jpg" alt="BIBIBOP dining room wall that reads BIBIBOP is 100% gluten free" width="640" height="493" loading="lazy">
+          <div><h3>The whole menu is <span class="nb">gluten-free</span></h3><p>Every base, protein, topping and sauce. We cook with tamari instead of soy sauce, and every location is certified by the Gluten Intolerance Group.</p></div>
+        </div>
+        <div class="tile t-pro">
+          <img src="img/double-protein.jpg" alt="Chicken being poured over a BIBIBOP bowl" width="800" height="1199" loading="lazy">
+          <div><h3>Protein that keeps you going</h3><p>Go for a Double Protein Bowl to add 10 to 28 more grams of protein.</p></div>
+        </div>
+        <div class="tile t-fresh">
+          <img src="img/bowl-in-hand.jpg" alt="A fresh BIBIBOP bowl held in front of the topping line" width="1300" height="867" loading="lazy">
+          <div><h3>Real food, prepped here</h3><p>Meats are grilled in our kitchen in small batches. Veggies are washed, cut and roasted in-house.</p></div>
+        </div>
+        <div class="tile t-kim">
+          <img src="img/kimchi.jpg" alt="Kimchi held up with chopsticks" width="650" height="705" loading="lazy">
+          <div><h3>Something for everyone at the table</h3><p>Vegan, vegetarian, dairy-free, spicy or mild. Our kimchi is vegan-friendly, our kitchen is peanut-free, and there's a smaller BIBICUP for kids.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDIT 3: stores. One .store block per location. Use one block for a single-store page, or repeat it for nearby stores.
+       data-q is what the map and directions search for. The id is the name used in ?store= links. -->
+  <section id="stores">
+    <div class="wrap">
+      <h2>Three BIBIBOPs north of Indy</h2>
+      <p class="sub">Dine in, take it to go, or order ahead and pick it up.</p>
+      <div class="stores">
+        <div class="list">
+
+          <article class="store on" id="westfield" data-town="Westfield" data-q="BIBIBOP Asian Grill, 124 W Spring Mill Pointe Dr, Westfield, IN 46074">
+            <div class="store-head"><h3>Westfield</h3><button class="show" type="button">Show on map</button></div>
+            <dl>
+              <dt>Address</dt><dd>124 W. Spring Mill Pointe Dr., Suite A, Westfield, IN 46074</dd>
+              <dt>Hours</dt><dd>Mon-Sat 10:30 AM - 9:30 PM<br>Sun 11:00 AM - 9:00 PM</dd>
+              <dt>Phone</dt><dd><a href="tel:+14632785798">(463) 278-5798</a></dd>
+            </dl>
+            <div class="ctas">
+              <a class="btn btn-primary btn-sm" href="https://www.google.com/maps/dir/?api=1&destination=BIBIBOP%20Asian%20Grill%2C%20124%20W%20Spring%20Mill%20Pointe%20Dr%2C%20Westfield%2C%20IN%2046074" target="_blank" rel="noopener">Get Directions</a>
+              <a class="btn btn-ghost btn-sm" href="https://bibibop.com/order/#start-order">Order Online</a>
+            </div>
+          </article>
+
+          <article class="store" id="zionsville" data-town="Zionsville" data-q="BIBIBOP Asian Grill, 11549 Sylo Crossing, Zionsville, IN 46077">
+            <div class="store-head"><h3>Zionsville</h3><button class="show" type="button">Show on map</button></div>
+            <dl>
+              <dt>Address</dt><dd>11549 Sylo Crossing, Zionsville, IN 46077</dd>
+              <dt>Hours</dt><dd>Mon-Sat 10:30 AM - 9:30 PM<br>Sun 11:00 AM - 9:00 PM</dd>
+              <dt>Phone</dt><dd><a href="tel:+12193325069">(219) 332-5069</a></dd>
+            </dl>
+            <div class="ctas">
+              <a class="btn btn-primary btn-sm" href="https://www.google.com/maps/dir/?api=1&destination=BIBIBOP%20Asian%20Grill%2C%2011549%20Sylo%20Crossing%2C%20Zionsville%2C%20IN%2046077" target="_blank" rel="noopener">Get Directions</a>
+              <a class="btn btn-ghost btn-sm" href="https://bibibop.com/order/#start-order">Order Online</a>
+            </div>
+          </article>
+
+          <article class="store" id="whitestown" data-town="Whitestown" data-q="BIBIBOP Asian Grill, 6338 Mills Drive, Whitestown, IN 46075">
+            <div class="store-head"><h3>Whitestown</h3><button class="show" type="button">Show on map</button></div>
+            <dl>
+              <dt>Address</dt><dd>6338 Mills Drive, Whitestown, IN 46075</dd>
+              <dt>Hours</dt><dd>Mon-Sat 10:30 AM - 9:30 PM<br>Sun 11:00 AM - 9:00 PM</dd>
+              <dt>Phone</dt><dd><a href="tel:+12193274333">(219) 327-4333</a></dd>
+            </dl>
+            <div class="ctas">
+              <a class="btn btn-primary btn-sm" href="https://www.google.com/maps/dir/?api=1&destination=BIBIBOP%20Asian%20Grill%2C%206338%20Mills%20Drive%2C%20Whitestown%2C%20IN%2046075&destination_place_id=ChIJ5RTG1PJTE4gRm8hSeWSaDU4" target="_blank" rel="noopener">Get Directions</a>
+              <a class="btn btn-ghost btn-sm" href="https://bibibop.com/order/#start-order">Order Online</a>
+            </div>
+          </article>
+
+        </div>
+        <div class="map"><iframe id="map" title="Map to BIBIBOP Westfield" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=BIBIBOP%20Asian%20Grill%2C%20124%20W%20Spring%20Mill%20Pointe%20Dr%2C%20Westfield%2C%20IN%2046074&z=14&output=embed"></iframe></div>
+      </div>
+      <p class="hol">Hours may be different on holidays.</p>
+    </div>
+  </section>
+
+  <section class="faq">
+    <div class="wrap">
+      <h2>Before your first visit</h2>
+      <p class="sub" style="margin-bottom:26px">Quick answers for first-timers.</p>
+      <details>
+        <summary>How do I get my free bowl?</summary>
+        <p>Create a BIBIBOP Rewards account online or in the BIBIBOP Rewards app. Your first bowl is on us with a $5 minimum purchase. After that, you earn points on every order.</p>
+      </details>
+      <details>
+        <summary><span>Is everything really <span class="nb">gluten-free?</span></span></summary>
+        <p>Yes, the entire menu. It isn't a gluten-free section. For other allergens, including soy, eggs and dairy, see the allergen chart on our <a href="https://bibibop.com/nutrition/">nutrition page</a>.</p>
+      </details>
+      <details>
+        <summary>Is the food spicy?</summary>
+        <p>Only if you want it to be. Yum Yum, Teriyaki and Sesame Ginger are mild. Gochujang and Spicy Sriracha bring the heat.</p>
+      </details>
+      <!-- EDIT 4: offer fine print -->
+      <details>
+        <summary>Offer details</summary>
+        <ul>
+          <li>For new BIBIBOP Rewards members.</li>
+          <li>A $5 minimum purchase is required.</li>
+          <li>Rewards don't apply to orders placed through third-party delivery services.</li>
+        </ul>
+      </details>
+    </div>
+  </section>
+
+  <section class="final">
+    <div class="wrap">
+      <div class="txt">
+        <h2>Come hungry. Leave with <span class="accent">good energy.</span></h2>
+        <p>Join BIBIBOP Rewards today and your first bowl is on us.</p>
+        <div class="ctas">
+          <a class="btn btn-white" href="https://bibibop.com/order/#signup">Get My Free Bowl</a>
+          <a class="btn btn-ghost" href="#stores">Find My Store</a>
+        </div>
+      </div>
+      <img src="img/rewards-app.jpg" alt="Guest opening the BIBIBOP app next to a bowl and iced tea" width="900" height="927" loading="lazy">
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; 2026 BIBIBOP Asian Grill</span>
+    <nav>
+      <a href="https://bibibop.com/menu/">Menu</a>
+      <a href="https://bibibop.com/nutrition/">Nutrition</a>
+      <a href="https://bibibop.com/rewards/">Rewards</a>
+      <a href="https://bibibop.com/catering/">Catering</a>
+      <a href="https://bibibop.com/privacy-policy/">Privacy Policy</a>
+    </nav>
+  </div>
+</footer>
+
+<div class="mbar">
+  <a class="btn btn-ghost" id="mdir" href="#stores">Find My Store</a>
+  <a class="btn btn-primary" href="https://bibibop.com/order/#signup">Get My Free Bowl</a>
+</div>
+
+<script>
+(function(){
+  var stores=[].slice.call(document.querySelectorAll('.store')), map=document.getElementById('map');
+  function pick(s){
+    stores.forEach(function(x){
+      var on=x===s; x.classList.toggle('on',on);
+      var b=x.querySelector('.show'); b.textContent=on?'On the map':'Show on map'; b.setAttribute('aria-pressed',on);
+    });
+    var src='https://www.google.com/maps?q='+encodeURIComponent(s.dataset.q)+'&z=14&output=embed';
+    if(map.getAttribute('src')!==src){map.src=src;map.title='Map to BIBIBOP '+s.dataset.town;}
+  }
+  stores.forEach(function(s){s.querySelector('.show').addEventListener('click',function(){pick(s); if(window.innerWidth<=1000) map.parentNode.scrollIntoView();})});
+  /* ?store=zionsville puts that store first, for ads aimed at one town */
+  var want=(new URLSearchParams(location.search).get('store')||'').toLowerCase();
+  var hit=stores.filter(function(s){return s.id===want})[0];
+  if(hit){
+    hit.parentNode.insertBefore(hit,hit.parentNode.firstElementChild);
+    document.getElementById('towns').textContent='BIBIBOP '+hit.dataset.town;
+    var m=document.getElementById('mdir'), d=hit.querySelector('.ctas a');
+    m.textContent='Get Directions'; m.href=d.href; m.target='_blank'; m.rel='noopener';
+  }
+  pick(hit||stores[0]);
+})();
+</script>
+</body>
+</html>
